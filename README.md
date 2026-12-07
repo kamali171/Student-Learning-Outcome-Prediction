@@ -75,7 +75,7 @@ The weights add up to 100, so the final score is out of 100. The weights and cut
 ## How to Run (Google Colab)
 
 1. Open Google Colab and create a new notebook.
-2. Paste the code from `learning_outcome_final.py` and run it.
+2. Paste the code from `Student Learning Outcome Prediction.py` and run it.
 3. Allow Google access when Colab asks (needed for the Google Sheet step).
 4. The code creates 200 demo students, calculates scores and outcomes, saves `learning_outcome_result.xlsx`, fills a Google Sheet and prints a **POWER BI LINK**.
 
