@@ -68,7 +68,7 @@ The weights add up to 100, so the final score is out of 100. The weights and cut
 
 ```
 .
-├── learning_outcome_final.py   # Full Colab code
+├── Student Learning Outcome Prediction.py   # Full Colab code
 └── README.md
 ```
 
